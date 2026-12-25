@@ -1,3 +1,12 @@
+---
+layout: default
+title: Docker 基础知识
+date: 2026-12-25 10:00:00 +0800
+categories: [运维, Docker]
+tags: [Docker, Linux, Ubuntu]
+---
+
+
 # Docker基础
 
 ### ubuntu安装
