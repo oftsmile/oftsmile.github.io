@@ -5,10 +5,11 @@ permalink: /search.json
 {% assign documents = site.posts | concat: site.projects | concat: site.labs | concat: site.wiki %}
 [
 {% for document in documents %}
+{% capture searchable %}{{ document.content | strip_html | normalize_whitespace }} {{ document.description }} {{ document.tech | join: ' ' }} {{ document.categories | join: ' ' }} {{ document.tags | join: ' ' }} {{ document.platform }} {{ document.subject }}{% endcapture %}
 {
   "title": {{ document.title | jsonify }},
   "url": {{ document.url | relative_url | jsonify }},
-  "content": {{ document.content | strip_html | strip_newlines | jsonify }}
+  "content": {{ searchable | strip | jsonify }}
 }{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]
