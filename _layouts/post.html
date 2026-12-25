@@ -1,0 +1,79 @@
+---
+layout: site
+---
+
+<article>
+
+  <h1>{{ page.title }}</h1>
+
+  <p>
+    发布时间：
+    {{ page.date | date: "%Y-%m-%d" }}
+  </p>
+
+  <p>
+    分类：
+    {{ page.categories | join: " / " }}
+  </p>
+
+  <p>
+    标签：
+    {{ page.tags | join: " / " }}
+  </p>
+
+  {% assign chars = content | strip_html | size %}
+
+  {% assign minutes = chars | divided_by: 400.0 | ceil %}
+
+  <p>
+    正文约 {{ chars }} 字符
+    ·
+    预计阅读 {{ minutes }} 分钟
+  </p>
+
+  <hr>
+
+  {{ content }}
+
+  <hr>
+
+  <p>
+    作者：{{ site.author }}
+  </p>
+
+  <p>
+    最后更新：
+    {{ page.updated | default: page.date | date: "%Y-%m-%d" }}
+  </p>
+
+  <div>
+
+    {% if page.previous.url %}
+
+      <p>
+        上一篇：
+        <a href="{{ page.previous.url | relative_url }}">
+          {{ page.previous.title }}
+        </a>
+      </p>
+
+    {% endif %}
+
+    {% if page.next.url %}
+
+      <p>
+        下一篇：
+        <a href="{{ page.next.url | relative_url }}">
+          {{ page.next.title }}
+        </a>
+      </p>
+
+    {% endif %}
+
+  </div>
+
+  <a href="{{ '/blog/' | relative_url }}">
+    ← 返回文章列表
+  </a>
+
+</article>
