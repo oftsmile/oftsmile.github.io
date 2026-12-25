@@ -1,11 +1,23 @@
 ---
-layout: default
-title: Docker 基础知识
-date: 2026-12-25 10:00:00 +0800
-categories: [运维, Docker]
-tags: [Docker, Linux, Ubuntu]
----
+layout: post
 
+title: Docker 基础知识
+
+date: 2026-12-25 10:00:00 +0800
+
+updated: 2026-12-25
+
+categories:
+  - 系统运维
+
+tags:
+  - Docker
+  - Linux
+  - Ubuntu
+  - 容器技术
+
+excerpt: Docker 基础知识、镜像管理、容器操作及常用命令。
+---
 
 # Docker基础
 
