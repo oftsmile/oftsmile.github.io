@@ -1,1 +1,38 @@
+- name: 首页
+  url: /
 
+- name: 博客
+  url: /blog/
+
+- name: 归档
+  url: /archives/
+
+- name: 分类
+  url: /categories/
+
+- name: 标签
+  url: /tags/
+
+- name: 项目
+  url: /projects/
+
+- name: 实验室
+  url: /labs/
+
+- name: 知识库
+  url: /wiki/
+
+- name: 学习路线
+  url: /roadmap/
+
+- name: 工具箱
+  url: /tools/
+
+- name: 导航
+  url: /links/
+
+- name: 搜索
+  url: /search/
+
+- name: 关于我
+  url: /about/
