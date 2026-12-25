@@ -1,8 +1,7 @@
 ---
-layout: default
+layout: site
 title: 关于我
 permalink: /about/
-description: 董思源（oftsmile）的网络安全实习经历、技术项目与公开文章。
 ---
 
 # 董思源 · oftsmile
