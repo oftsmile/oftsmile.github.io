@@ -7,7 +7,7 @@ title: 首页
 
 记录网络安全学习、系统运维和开发实践。
 
-[首页](/) · [关于我](/about/) · [GitHub](https://github.com/lant34m)
+[首页](/) · [关于我](/about/) · [GitHub](https://github.com/oftsmile)
 
 ---
 
