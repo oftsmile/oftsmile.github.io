@@ -1,20 +1,101 @@
-title: lant34m
+# ==========================
+# 网站基本信息
+# ==========================
+
+title: oftsmile
+
 description: 网络安全 | 系统运维 | 技术研究
-url: "https://lant34m.github.io"
+
+url: "https://oftsmile.github.io"
+
 baseurl: ""
+
+author: oftsmile
+
+lang: zh-CN
+
+timezone: Asia/Shanghai
+
+
+# ==========================
+# 保留现有 Hacker 主题
+# ==========================
 
 theme: jekyll-theme-hacker
 
-lang: zh-CN
-timezone: Asia/Shanghai
+show_downloads: false
+
+
+# ==========================
+# Markdown 配置
+# ==========================
 
 markdown: kramdown
+
 highlighter: rouge
 
 permalink: /posts/:title/
 
-show_downloads: false
-
 kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
+
+
+# ==========================
+# 自定义内容集合
+# ==========================
+
+collections:
+
+  projects:
+    output: true
+    permalink: /projects/:path/
+
+  labs:
+    output: true
+    permalink: /labs/:path/
+
+  wiki:
+    output: true
+    permalink: /wiki/:path/
+
+
+# ==========================
+# 默认页面布局
+# ==========================
+
+defaults:
+
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: site
+
+  - scope:
+      path: ""
+      type: labs
+    values:
+      layout: site
+
+  - scope:
+      path: ""
+      type: wiki
+    values:
+      layout: site
+
+
+# ==========================
+# 网站插件
+# ==========================
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag

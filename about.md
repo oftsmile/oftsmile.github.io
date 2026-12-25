@@ -2,12 +2,12 @@
 layout: default
 title: 关于我
 permalink: /about/
-description: 董思源（lant34m）的网络安全实习经历、技术项目与公开文章。
+description: 董思源（oftsmile）的网络安全实习经历、技术项目与公开文章。
 ---
 
-# 董思源 · lant34m
+# 董思源 · oftsmile
 
-[博客首页]({{ '/' | relative_url }}) · [GitHub](https://github.com/lant34m) · [先知社区](https://xz.aliyun.com/u/57683)
+[博客首页]({{ '/' | relative_url }}) · [GitHub](https://github.com/oftsmile) · [先知社区](https://xz.aliyun.com/u/57683)
 
 你好，我是董思源。我关注安全运营、主机应急响应和安全自动化。排查一台主机时，我喜欢把进程、账户、网络连接和日志放在一起看，弄清哪些线索值得追踪，哪些结论还需要验证。
 
