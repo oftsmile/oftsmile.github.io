@@ -10,17 +10,11 @@ apt-get install docker.io
 
 可以通过网页版DockerHub搜索
 
-![image-20220606115336406](http://pic.oft5mile.cn/storage/app/uploads/2022/06/06/629d7a4b07ff6.png)
-
-可以通过
-
 ```
 docker search 
 ```
 
 直接搜索
-
-![image-20220606115534966](http://pic.oft5mile.cn/storage/app/uploads/2022/06/06/629d7aba4074c.png)
 
 ### 下载镜像
 
@@ -53,8 +47,6 @@ docker-compose up -d
 docker images
 ```
 
-![image-20220606115707852](http://pic.oft5mile.cn/storage/app/uploads/2022/06/06/629d7b1747702.png)
-
 ### 运行镜像创建容器
 
 ```
@@ -67,13 +59,7 @@ docker run -it -d -p xxxx:xxxx REPOSITORY:TAG
 使用 -i、-t选项可以在运行的Bash shell中进行输入与输出
 ```
 
-![image-20220606120240897](http://pic.oft5mile.cn/storage/app/uploads/2022/06/06/629d7c643f89f.png)
-
 **注意**：不可使用重复本地端口
-
-借用盘古实验室PPT
-
-![image-20220607153925528](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f00ae23acd.png)
 
 ### 查看本地容器
 
@@ -98,8 +84,6 @@ docker exec -it CONTAINERID /bin/sh
 命令区别在容器内是否有bash
 docker attach CONTAINERID
 ```
-
-![image-20220606121701755](http://pic.oft5mile.cn/storage/app/uploads/2022/06/06/629d7fc10a761.png)
 
 ### 复制文件
 
@@ -165,10 +149,6 @@ docker load -i name.tar
 
 
 # Dockerfile
-
-借用盘古实验室PPT
-
-![image-20220607153842960](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f0083a0f8b.png)
 
 ### FROM 指定基础镜像
 
@@ -269,11 +249,6 @@ WORKDIR /path/to/workdir
 
 ### 构建CMS
 
-![image-20220607124504653](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629ed7d10a77b.png)
-
-![image-20220607123103072](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629ed48f54302.png)
-
-![image-20220607123114985](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629ed493699da.png)
 
 先说Dockerfile文件，基础镜像是`lamp_alpine:php56_mariadb10.2`，基础镜像内自带apache、mysql和php环境，定义了时区是`Asia/Shanghai`。
 
@@ -329,12 +304,6 @@ WORKDIR /path/to/workdir
 
 ### 构建Middleware
 
-![image-20220607160424135](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f06889b264.png)
-
-![image-20220607160438060](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f06967ff3a.png)
-
-![image-20220607160451696](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f06a43085c.png)
-
 从基础镜像`openjdk:8u111-alpine`构建，设置时区为`Aisa/Shanghai`，将脚本文件复制进docker容器；
 
 新建目录，给予`docker-entrypotint.sh`脚本文件执行权限；
@@ -357,15 +326,3 @@ WORKDIR /path/to/workdir
 > 3）最后，执行docker-compose up命令，这样Compose就会创建和运行整个应用了
 
 一般Dockerfile就够了，如果后续有用到，再编写。
-
-借用盘古实验室PPT
-
-![image-20220607182719542](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f280849d9f.png)
-
-![image-20220607182741788](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f281ea4c6f.png)
-
-编写docker-compose.yml的目的大部分是为了可以指定镜像名和端口，利用`docker-compose up -d`命令直接一键运行。
-
-![image-20220607182335293](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f272805b2f.png)
-
-![image-20220607182407960](http://pic.oft5mile.cn/storage/app/uploads/2022/06/07/629f274877590.png)
