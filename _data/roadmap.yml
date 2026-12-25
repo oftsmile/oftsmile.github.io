@@ -1,0 +1,27 @@
+- name: Linux Fundamentals
+  platform: HTB Academy
+  progress: 0
+
+- name: Windows Fundamentals
+  platform: HTB Academy
+  progress: 0
+
+- name: Network Fundamentals
+  platform: HTB Academy
+  progress: 0
+
+- name: Python
+  platform: Self Study
+  progress: 0
+
+- name: Security Operations
+  platform: LetsDefend
+  progress: 0
+
+- name: Digital Forensics
+  platform: CyberDefenders
+  progress: 0
+
+- name: Docker
+  platform: HomeLab
+  progress: 0
