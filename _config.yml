@@ -1,11 +1,20 @@
+title: lant34m
+description: 网络安全 | 系统运维 | 技术研究
+url: "https://lant34m.github.io"
+baseurl: ""
+
 theme: jekyll-theme-hacker
-lsi: false
-safe: true
-source: [your repo's top level directory]
-incremental: false
+
+lang: zh-CN
+timezone: Asia/Shanghai
+
+markdown: kramdown
 highlighter: rouge
-gist:
-  noscript: false
+
+permalink: /posts/:title/
+
+show_downloads: false
+
 kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
